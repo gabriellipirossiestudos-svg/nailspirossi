@@ -1281,8 +1281,8 @@ const CONFIG = {
     email: "contato@gropi.com.br",   // 🚨 ATENÇÃO: troque pelo e-mail real
 
     // 📊 Marketing & Analytics (Deixe vazio "" se ainda não tiver)
-    ga4Id: "G-MC6EZSVK2F",           // Google Analytics 4  → ex.: "G-ABC123XYZ"
-    gtmId: "GTM-NRHRLFHZ",           // Google Tag Manager  → ex.: "GTM-ABC123"
+    ga4Id: "G-ZRY70JKD44",           // Google Analytics 4  → ex.: "G-ABC123XYZ"
+    gtmId: "GTM-M78KWLF7",           // Google Tag Manager  → ex.: "GTM-ABC123"
     metaPixelId: "",     // Meta (Facebook) Pixel → ex.: "1234567890"
     googleAdsId: "",     // Google Ads Conversion → ex.: "AW-123456789"
 
@@ -1709,6 +1709,12 @@ if(hasConsent()) initTrackers();
 $('#year').textContent = new Date().getFullYear();
 bindContactLinks();
 track('page_view', { page_location: location.href });
+</script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-M78KWLF7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
 </script>
 </body>
 </html>
